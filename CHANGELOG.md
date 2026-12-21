@@ -2,6 +2,10 @@
 
 All notable changes to this project are listed here. Versions follow [Semantic Versioning](https://semver.org).
 
+## 0.7.2
+
+- Maintenance release: nothing amcli does changed. Development only: the Node.js type definitions (`@types/node` 26.6.12), which aren't in the package
+
 ## 0.7.1
 
 - In a settings file, relative paths for `AMCLI_CA_FILE` and `AMCLI_PASSWORD_FILE` are relative to the file, not the current folder, so the file works wherever amcli runs, such as when an MCP client starts `amcli mcp`. Values already in the environment still win
